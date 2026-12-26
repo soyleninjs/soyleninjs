@@ -1,6 +1,6 @@
 # Hola, soy Lenin Felix 👋
 
-**Frontend Developer** · CDMX, México
+**Frontend Developer**
 
 Creo librerías, extensiones de Chrome y apps que resuelven problemas del día a día, y aquí reúno mis proyectos personales. En el trabajo desarrollo themes de Shopify a la medida en GetMore.
 
