@@ -1,74 +1,59 @@
-<h1 align="center">Hola 👋 soy Lenin Felix 😎</h1>
+# Hola, soy Lenin Felix 👋
 
-```javascript
-class SoyLeninJS {
-  constructor(){
-    this.name = "Lenin Felix"
-    this.username = "soyleninjs"
-    this.job = "Frontend Developer"
-    this.location = "CDMX, México"
-    this.web = "soylenin.com"
-  }
-}
-```
+**Frontend Developer** · CDMX, México
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<h2>Sobre Mí</h2>
+Creo librerías, extensiones de Chrome y apps que resuelven problemas del día a día, y aquí reúno mis proyectos personales. En el trabajo desarrollo themes de Shopify a la medida en GetMore.
 
-<ul>
-  <li>🖥️ Frontend Developer</li>
-  <li>🛍️ Shopify Themes Developer</li>
-  <li>🎸 Hobbie: Tocar guitarra y videojuegos</li>
-  <li>😄 Fan de Javascript y Css3</li>
-  <li>🧩 Mi extension de chrome: <a href="https://chromewebstore.google.com/detail/devtools-for-frontends/jlgjopfebbpmjmbjblbgkjiiolpognjb">Devtools for Frontends</a></li>
-  <li>🧩 Mi otra extension de chrome: <a href="https://chromewebstore.google.com/detail/easy-stickers/dkdndeekfmejgnnjladaaahjgjplnand">Easy Stickers</a></li>
-  <li>🕹️ Mi plugin JS: <a href="https://www.npmjs.com/package/hequalizer">Hequalizer</a></li>
-  <li>🕹️ Mi otro plugin JS: <a href="https://swappit.soylenin.com">Swappit</a></li>
-</ul>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/leninfelix/)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~soyleninjs)
+[![DEV](https://img.shields.io/badge/DEV-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/soyleninjs)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white)](https://codepen.io/soyleninjs)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/soyleninjs)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/soyleninjs/)
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<h2>Lenguajes de programación</h2>
+## Mis proyectos
 
-<p align="left">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-  <img src="https://img.shields.io/badge/-Liquid-95bf47?style=for-the-badge&logo=shopify&logoColor=fff&labelColor=95bf47">
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-  <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white">
-  <img src="https://img.shields.io/badge/POSTCSS-fff?style=for-the-badge&logo=postcss&logoColor=dd3a0b">
-  <img src="https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white"/>
-</p>
+### 📦 Librerías y plugins
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<h2>Mis RS</h2>
+| Proyecto | Qué hace | Enlaces |
+| :-- | :-- | :-- |
+| **Swappit** | Actualiza partes del HTML sin recargar la página, de forma declarativa y sin necesidad de una SPA. | [Código](https://github.com/soyleninjs/swappit) · [npm](https://www.npmjs.com/package/@soyleninjs/swappit) |
+| **Hequalizer** | Iguala la altura de elementos con variables CSS, por grupos y por breakpoint. | [Código](https://github.com/soyleninjs/hequalizer) · [npm](https://www.npmjs.com/package/hequalizer) |
+| **Light Masonry** | Layout masonry estilo Pinterest sobre CSS Grid, responsive y sin dependencias. | [Demo](https://masonry.soylenin.com) · [Código](https://github.com/soyleninjs/light-masonry) · [npm](https://www.npmjs.com/package/light-masonry) |
+| **PostCSS Flow** | Plugin de PostCSS con la función `flow()` para crear valores fluidos con control por breakpoint. | [Código](https://github.com/soyleninjs/postcss-flow) · [npm](https://www.npmjs.com/package/@soyleninjs/postcss-flow) |
 
-<p>
-  <a target="_blank" href="https://soylenin.com/"><img src="https://img.shields.io/badge/portfolio-000?&style=for-the-badge&logo=&logoColor=white%22"></img></a>
-  <a target="_blank" href="https://www.linkedin.com/in/leninfelix/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"></img></a>
-  <a target="_blank" href="https://twitter.com/soyleninjs"><img src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white"></img></a>
-  <a target="_blank" href="https://www.instagram.com/soyleninjs/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"></img></a>
-</p>
+### 🧩 Extensiones de Chrome
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<h2>Software & Herramientas</h2>
- 
-<p>
-  <a target="_blank" href="https://dev.to/soyleninjs"><img src="https://img.shields.io/badge/dev.to-000?style=for-the-badge&logo=devdotto&logoColor=white"></img></a>
-  <a target="_blank" href="https://codepen.io/soyleninjs"><img alt="Codepen" src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white"></a>
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
-  <img alt="Udemy" src="https://img.shields.io/badge/Udemy-EC5252?style=for-the-badge&logo=Udemy&logoColor=white">
-  <img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white">
-  <img alt="Stack Overflow" src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white">
-  <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white">
-</p>
+| Proyecto | Qué hace | Enlaces |
+| :-- | :-- | :-- |
+| **Devtools for Frontends** | Panel con cajas redimensionables, guías y editor CSS para maquetar sobre cualquier página. | [Instalar](https://chromewebstore.google.com/detail/devtools-for-frontends/jlgjopfebbpmjmbjblbgkjiiolpognjb) |
+| **Easy Edit** | Cambia textos, imágenes y fondos de cualquier página con un clic. | [Instalar](https://chromewebstore.google.com/detail/easy-edit/ebhhcnhmnpjpmhifakgfdphlhhnniend) |
+| **Easy Stickers** | Guarda, organiza y copia tus stickers favoritos mientras chateas. | [Instalar](https://chromewebstore.google.com/detail/easy-stickers/dkdndeekfmejgnnjladaaahjgjplnand) |
+| **Easy Notes** | Notas rápidas en Markdown, privadas y guardadas en tu navegador. | [Instalar](https://chromewebstore.google.com/detail/easy-notes/gpgekbelccnkkblkcaalmhpmnjhjggdn) |
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<h2>🏆 GitHub Trophies</h2>
-<img src="https://github-profile-trophy.vercel.app/?username=soyleninjs&theme=gruvbox" />
+### 🖥️ Apps y herramientas
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<h2>Apoyo 😘</h2>
-<a target="_blank" href="https://ko-fi.com/G2G42SCZF"><img alt="Codepen" src="https://ko-fi.com/img/githubbutton_sm.svg"></a>
+| Proyecto | Qué hace | Enlaces |
+| :-- | :-- | :-- |
+| **SpiderGit** | Cliente Git de escritorio con grafo de ramas, diffs, rebase interactivo y resolución de conflictos. | — |
+| **Easy Recipes** | Recordatorio de medicamentos y control de dosis. | [Abrir](https://recipes.soylenin.com) |
+| **Easy Placeholder** | Imágenes placeholder con solo escribir una URL, en SVG, PNG, JPEG o WEBP. | [Abrir](https://ph.soylenin.com) |
+| **Richtext Placeholder** | Generador de texto demo con formato, para probar contenido real en tus diseños. | [Abrir](https://ph.soylenin.com/text) |
 
+## Tecnologías
+
+![Shopify](https://img.shields.io/badge/Shopify_%2F_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostCSS](https://img.shields.io/badge/PostCSS-DD3A0A?style=flat-square&logo=postcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+🎸 Cuando no estoy programando, toco la guitarra o juego videojuegos. Si algo de esto te sirvió, puedes [invitarme un café](https://ko-fi.com/G2G42SCZF) ☕
