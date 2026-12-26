@@ -37,6 +37,7 @@ Creo librerías, extensiones de Chrome y apps que resuelven problemas del día a
 | :-- | :-- | :-- |
 | **Arachnogit** | Cliente Git de escritorio con grafo de ramas, diffs, rebase interactivo y resolución de conflictos. | — |
 | **Easy Recipes** | Recordatorio de medicamentos y control de dosis. | [Abrir](https://recipes.soylenin.com) |
+| **Mástil Vivo** | Aprende guitarra jugando: mástil interactivo, tablatura y un juego que te escucha por el micrófono. | [Demo](https://soyleninjs.github.io/mastil-vivo/) · [Código](https://github.com/soyleninjs/mastil-vivo) |
 | **Easy Placeholder** | Imágenes placeholder con solo escribir una URL, en SVG, PNG, JPEG o WEBP. | [Abrir](https://ph.soylenin.com) |
 | **Richtext Placeholder** | Generador de texto demo con formato, para probar contenido real en tus diseños. | [Abrir](https://ph.soylenin.com/text) |
 
